@@ -2,9 +2,9 @@ import { z } from "zod";
 
 // zod schema
 const postSchema = z.object({
-  id: z.number(),
-  img_url: z.string().url(),
-  caption: z.string().nullable(),
+  id: z.string(),
+  image_url: z.string().url(),
+  caption: z.string().optional(),
   created_at: z.string(),
 });
 
